@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan Ali Warraich - Journalist & Lecturer</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="icon" href="https://www.tribunewired.com/wp-content/uploads/2021/01/cropped-logothird-1-1.png" type="image/x-icon">
+    <style>
+        /* Custom scrollbar for a darker aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a202c; /* dark gray */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4a5568; /* slightly lighter gray */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280; /* even lighter gray on hover */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-relaxed">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-4xl">
+
+        <!-- Hero/Intro Section -->
+        <header id="hero" class="text-center py-10 md:py-16 bg-gray-800 rounded-lg shadow-xl mb-12">
+            <div class="mb-6">
+                <img src="https://via.placeholder.com/150/4f46e5/ffffff?text=FA" alt="Faizan Ali Warraich" class="rounded-full w-32 h-32 mx-auto border-4 border-indigo-500 shadow-md">
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-indigo-400 mb-2">Faizan Ali Warraich</h1>
+            <p class="text-lg sm:text-xl text-gray-300 mb-4">Journalist | Lecturer | Fact Check</p>
+            <p class="text-md text-gray-400">Lahore, Punjab, Pakistan</p>
+            <div class="mt-6 flex justify-center space-x-4">
+                <a href="https://www.tribunewired.com/" target="_blank" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-6 rounded-full transition duration-300 ease-in-out shadow-md">
+                    My Website
+                </a>
+                <!-- You can add more social links here if available, e.g., Twitter -->
+                <a href="https://twitter.com/faizanwarraichh" target="_blank" class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-2 px-6 rounded-full transition duration-300 ease-in-out shadow-md">
+                    Twitter
+                </a>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">About Me</h2>
+            <p class="text-gray-300 text-lg leading-relaxed">
+                Experienced content writer and assistant news editor with a demonstrated history of working across digital, print and broadcast media. Skilled in social media, digital media, editing and public speaking. A media and communication professional with an M.Phil. in Mass Communication from the University of Central Punjab, currently serving as a lecturer at Punjab University and a digital media journalist at SAMAA TV.
+            </p>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">Experience</h2>
+
+            <!-- Experience Item -->
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Visiting Lecturer</h3>
+                <p class="text-indigo-300 text-lg mb-2">University of the Punjab · Contract</p>
+                <p class="text-gray-400 mb-3">Dec 2025 - Present · 4 mos · Lahore, Punjab, Pakistan · On-site</p>
+                <p class="text-gray-300 leading-relaxed">It’s always a pleasure and challenging to be back on campus, sharing experiences and discussing the evolving landscape of media while emphasizing the core ethics of journalism in the age of rapidly changing AI models. I am currently teaching multimedia journalism to final-year students in the Film and TV department at Punjab University.</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Web Journalist</h3>
+                <p class="text-indigo-300 text-lg mb-2">SAMAA TV · Full-time</p>
+                <p class="text-gray-400 mb-3">Dec 2022 - Present · 3 yrs 4 mos · Lahore District, Punjab, Pakistan · On-site</p>
+                <p class="text-gray-300 leading-relaxed">Samaa TV has incredibly broadened my professional horizons, teaching me to navigate social media, digital media, and website journalism. Leading from the front, experimenting with multimedia journalism, and sharing real-time stories on Twitter and Facebook has opened up a whole new world. It’s always fascinating and rewarding to explore and adapt to changing media trends, especially having started my journey in print media.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Digital Journalism · Multimedia Journalism · Online News · News Production · Fact-checking · Video Journalism · New Media</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Editor in Chief</h3>
+                <p class="text-indigo-300 text-lg mb-2">Tribune Wired · Self-employed</p>
+                <p class="text-gray-400 mb-3">Feb 2021 - Present · 5 yrs 2 mos · Los Angeles, California, United States · Hybrid</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Assistant News Editor</h3>
+                <p class="text-indigo-300 text-lg mb-2">24 News HD · Full-time</p>
+                <p class="text-gray-400 mb-3">Mar 2020 - Dec 2022 · 2 yrs 10 mos · Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I am working as Assistant News Editor at 24 News HD TV Channel. I take pride in the fact that the ideas pitched by me turned out to be very good human interest stories. I have been doing web stories on human rights, child rights, refugees and metropolitan issues. My effort all along has been to excel in digital journalism.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Visiting Lecturer</h3>
+                <p class="text-indigo-300 text-lg mb-2">University Of Central Punjab · Part-time</p>
+                <p class="text-gray-400 mb-3">Oct 2017 - Apr 2021 · 3 yrs 7 mos · Lahore, Punjab, Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I gave lectures on English News Writing English techniques and supervised dozens of projects on different topics. A practical approach of ‘Plan Your Project’ was applied that gave immense results and motivated students to learn, apply and work on feature stories.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Visiting Lecturer</h3>
+                <p class="text-indigo-300 text-lg mb-2">NUML Official · Contract</p>
+                <p class="text-gray-400 mb-3">Feb 2020 - Mar 2021 · 1 yr 2 mos · Lahore District, Punjab, Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I taught News Reporting and Writing, Sub Editing, Media Laws and Ethics, Technical Writing, Photojournalism and Urdu Journalism subjects at Numl University Lahore Campus. The university provides Information and Communication Technology (ICT) facilities that actually change traditional teaching methods. I supervised dozens of final projects. A practical approach of ‘Plan Your Project’ is being applied to motivate students in learning new skills, applying theoretical content and working on hard news and feature stories.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Content Creator</h3>
+                <p class="text-indigo-300 text-lg mb-2">Mashable Pakistan · Part-time</p>
+                <p class="text-gray-400 mb-3">May 2020 - Oct 2020 · 6 mos · Lahore, Punjab, Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I helped Mashabale Pakistan to create content in Technology and Business domains.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Reporter</h3>
+                <p class="text-indigo-300 text-lg mb-2">The Nation · Full-time</p>
+                <p class="text-gray-400 mb-3">Mar 2016 - Oct 2019 · 3 yrs 8 mos · Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I worked for daily The Nation as Staff Reporter. My beats were District government, Education, minorities, human rights, art and culture. I was also part of The Nation’s Features Desk. I take pride in the fact that the ideas pitched by me turned out to be very good feature stories. I have been doing on the spot stories for the web as well as covering live special occasion. My effort all along has been to excel in digital journalism.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+            <div class="mb-8 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Reporter</h3>
+                <p class="text-indigo-300 text-lg mb-2">Daily Times Pakistan · Full-time</p>
+                <p class="text-gray-400 mb-3">Jan 2014 - Mar 2016 · 2 yrs 3 mos · Pakistan</p>
+                <p class="text-gray-300 leading-relaxed">I worked for daily Times as Staff Reporter. I covered minorities, art, culture, human rights, education and tourism. My forte is and has always been adapting to new technologies and taking up challenging assignments.</p>
+                <p class="text-sm text-gray-400 mt-3">Skills: Journalism</p>
+            </div>
+
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">Education</h2>
+
+            <div class="mb-6 p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">University Of Central Punjab</h3>
+                <p class="text-indigo-300 text-lg mb-2">M.Phil Media and Communication Studies (Research Track)</p>
+                <p class="text-gray-400 mb-3">2016 - 2018</p>
+                <p class="text-gray-300 leading-relaxed">Thesis Title: Analytical Study of US Elite Press on Terrorism Reporting in Pakistan: A Case Study of New York Times and Washington Post (February 2017 to February 2018)</p>
+            </div>
+
+            <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-2xl font-semibold text-gray-100 mb-1">Superior College</h3>
+                <p class="text-indigo-300 text-lg mb-2">BS Mass Communication Management, News writing and Reporting</p>
+                <p class="text-gray-400 mb-3">2009 - 2013</p>
+                <p class="text-gray-300 leading-relaxed">BS Mass Communication Management from Superior Group of Colleges actually provided me the baseline for all of my future initiatives within the media industry.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">Skills</h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Journalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Digital Journalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Multimedia Journalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Fact-checking</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Social Media</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Digital Media</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Editing</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Public Speaking</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Online News</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">News Production</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Video Journalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">New Media</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">News Reporting and Writing</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Sub Editing</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Media Laws and Ethics</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Technical Writing</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Photojournalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Urdu Journalism</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Content Creation</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Data Visualization</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Infographics</span>
+                <span class="bg-indigo-600 text-white px-4 py-2 rounded-full text-md font-medium shadow-sm">Live Blogging</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">Key Projects & Coverage</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Urban Issues Reporting</h3>
+                    <p class="text-gray-300">Actively reported on various metropolitan and urban challenges, including infrastructure, public services, and community development, often highlighting human interest angles.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Minorities Coverage</h3>
+                    <p class="text-gray-300">Specialized in covering issues faced by minority communities in Pakistan, including Hindus, Sikhs, and Christians, bringing their stories and perspectives to the forefront.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Political Processions & Speeches</h3>
+                    <p class="text-gray-300">Provided comprehensive coverage of significant political events, public processions, and speeches, ensuring real-time and accurate reporting for various media platforms.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Interviews with Political Personalities</h3>
+                    <p class="text-gray-300">Conducted insightful interviews with prominent political figures, delving into key national and regional issues, and extracting valuable perspectives for public dissemination.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Data Visualization & Infographics</h3>
+                    <p class="text-gray-300">Developed compelling data visualizations and infographics to simplify complex news stories and statistical information, making them more accessible and engaging for audiences.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Live Blogging from Events</h3>
+                    <p class="text-gray-300">Pioneered live blogging for major events, providing instant updates, commentary, and multimedia content, enhancing real-time engagement and coverage.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-2">Cross-Border Stories</h3>
+                    <p class="text-gray-300">Engaged in reporting on cross-border issues, exploring international relations, shared cultural aspects, and regional dynamics that impact multiple nations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="mb-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-400 mb-6 border-b-2 border-indigo-600 pb-2">Licenses & Certifications</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Google Prompting Essentials</h3>
+                    <p class="text-indigo-300 text-lg mb-2">Google</p>
+                    <p class="text-gray-400">Issued Sep 2025</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Google AI Essentials</h3>
+                    <p class="text-indigo-300 text-lg mb-2">Google</p>
+                    <p class="text-gray-400">Issued Sep 2025</p>
+                    <p class="text-sm text-gray-400 mt-2">Completed five courses developed by Google, demonstrating competence in using AI tools responsibly and improving productivity.</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Writing with Flair: How to Become an Exceptional Writer</h3>
+                    <p class="text-indigo-300 text-lg mb-2">LinkedIn</p>
+                    <p class="text-gray-400">Issued Apr 2020</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Storytelling with Data</h3>
+                    <p class="text-indigo-300 text-lg mb-2">LinkedIn</p>
+                    <p class="text-gray-400">Issued Apr 2020</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Editing Mastery: How to Edit Writing to Perfection</h3>
+                    <p class="text-indigo-300 text-lg mb-2">LinkedIn</p>
+                    <p class="text-gray-400">Issued Apr 2020</p>
+                </div>
+                <div class="p-6 bg-gray-700 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-1">Public Speaking Foundations (2012)</h3>
+                    <p class="text-indigo-300 text-lg mb-2">LinkedIn</p>
+                    <p class="text-gray-400">Issued Mar 2020</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 py-6 border-t-2 border-gray-700 text-gray-400">
+            <p>&copy; 2026 Faizan Ali Warraich. All rights reserved.</p>
+            <p class="mt-2">Built with <span class="text-red-500">&hearts;</span> and Tailwind CSS</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
